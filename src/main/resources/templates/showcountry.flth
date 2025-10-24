@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Country</title>
+</head>
+<body>
+    <h2>Country Details</h2>
+    <a href="/countries">Back to List</a>
+    <hr/>
+
+    <h3>Country</h3>
+    <p><strong>ID:</strong> ${country.id}</p>
+    <p><strong>Name:</strong> ${country.name}</p>
+    <p><strong>Language:</strong> ${country.language}</p>
+
+    <hr/>
+    <h3>Capital</h3>
+    <#if country.capital??>
+        <p><strong>ID:</strong> ${country.capital.id}</p>
+        <p><strong>Name:</strong> ${country.capital.name}</p>
+        <p><strong>Population:</strong> ${(country.capital.population)!''}</p> <p><strong>Area:</strong> ${(country.capital.area)!''} sq km</p> <#else>
+        <p>No capital information available.</p>
+    </#if>
+
+    <br/>
+    <a href="/edit-country/${country.id}">Edit This Country</a>
+</body>
+</html>

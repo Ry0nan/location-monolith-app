@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Countries</title>
+    <style>
+        table, th, td { border: 1px solid black; border-collapse: collapse; }
+        th, td { padding: 5px; }
+        .add-link { margin-bottom: 10px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>List of Countries</h2>
+
+    <div class="add-link">
+       <a href="/add-country">Add New Country</a>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Country Name</th>
+                <th>Language</th>
+                <th>Capital City</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <#list countries as country>
+                <tr>
+                    <td>${country.name}</td>
+                    <td>${country.language}</td>
+                    <td>${(country.capital.name)!'N/A'}</td>
+                    <td>
+                        <a href="/show-country/${country.id}">View</a>
+                        |
+                        <a href="/edit-country/${country.id}">Edit</a>
+                        |
+                        <a href="/delete-country/${country.id}">Delete</a>
+                    </td>
+                </tr>
+            </#list>
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Country</title>
+</head>
+<body>
+    <h2>Add New Country and Capital</h2>
+    <a href="/countries">Back to List</a>
+    <hr/>
+
+    <form action="/add-country" method="post">
+        <h3>Country Details</h3>
+        <label>Country Name:</label><br>
+        <input type="text" name="name" /><br>
+        <label>Language:</label><br>
+        <input type="text" name="language" /><br>
+
+        <h3>Capital Details</h3>
+        <label>Capital Name:</label><br>
+        <input type="text" name="capital.name" /><br>
+        <label>Capital Population:</label><br>
+        <input type="number" name="capital.population" /><br>
+        <label>Capital Area (sq km):</label><br>
+        <input type="number" step="0.01" name="capital.area" /><br>
+
+        <br>
+        <input type="submit" value="Submit" />
+    </form>
+</body>
+</html>
